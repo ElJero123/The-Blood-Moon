@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  font-family: 'Great Vibes', cursive;
+}
+
+html, body {
+  background-color: black;
+}
+
+header, section, div {
+  z-index: 20;
+}
